@@ -193,7 +193,7 @@ Ejemplo:
 |-----------|---------|
 |const city = 'Vitoria'|city = 'Vitoria 2'|
 |console.log(city);|console.log(city);|
-_|**Resultado: "Scottsdale"**_|_**Resultado:Uncaught TypeError: Assignment to constant variable.**_ |
+|_**Resultado: "Scottsdale"**_|_**Resultado:Uncaught TypeError: Assignment to constant variable.**_ |
 
 ## Qué es una función de flecha
 
