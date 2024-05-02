@@ -216,13 +216,13 @@ A continuacion se puede ver una imagen, donde se muestra la diferencia en la sin
 
 `helloWorld = () => {console.log("Hi there");} `
 
-`helloWorld();` **//Resultado "Hi there"**
+`helloWorld();` **// Resultado "Hi there"**
 
 * Ejemplo de función flecha con 1 argumento, donde firstName es el nombre de la función y fName es su unico argumento, cuando pasamos un solo argumento no es necesario poner parentesis() así:
 
 `firstName = fName => { console.log(fName.toUpperCase());} `
 
-`firstName('Aroa');`**//Resultado "AROA"**
+`firstName('Aroa');`**// Resultado "AROA"**
 
 * Ejemplo de función flecha con mas de 1 argumento, donde fullName es el nombre de la función y fName y lName los argumentos, cuando pasamos mas de un argumentos debe ir () y separados por como(,) así:
 
@@ -232,7 +232,7 @@ A continuacion se puede ver una imagen, donde se muestra la diferencia en la sin
 
 `}`
 
-`fullName('Saioa', 'Caicedo');` **//Resultado "Saioa Caicedo"**
+`fullName('Saioa', 'Caicedo');` **// Resultado "Saioa Caicedo"**
 
 ## Qué es la deconstrucción de variables
 
@@ -252,11 +252,11 @@ La asignación de desestructuración es una poderosa característica que vino co
 
 `const nombre3 = nombres[3]; `
 
-`console.log(nombre1);` **//Resultado "Aroa"**
+`console.log(nombre1);` **// Resultado "Aroa"**
 
-`console.log(nombre2);` **//Resultado "Saioa"**
+`console.log(nombre2);` **// Resultado "Saioa"**
 
-`console.log(nombre3);` **//Resultado "Cindy"**
+`console.log(nombre3);` **// Resultado "Cindy"**
 
 Si queremos extraer datos de arreglos, es bastante simple usando la asignación de desestructuración, En el siguiente ejemplo se pone cada nombre de la lista en una variable respectivamente así:
 
@@ -264,11 +264,11 @@ Si queremos extraer datos de arreglos, es bastante simple usando la asignación 
 
 `const [nombre1, nombre2, nombre3] = nombres; `
 
-`console.log(nombre1);` **//Resultado "Aroa"**
+`console.log(nombre1);` **// Resultado "Aroa"**
 
-`console.log(nombre2);` **//Resultado "Saioa"**
+`console.log(nombre2);` **// Resultado "Saioa"**
 
-`console.log(nombre3);` **//Resultado "Cindy"**
+`console.log(nombre3);` **// Resultado "Cindy"**
 
 Si para el ejemplo anterior quisieramos omitir algun valor del arreglo que no necesitemos se podria hacer usando (,) de la siguiente forma:
 
@@ -276,9 +276,9 @@ Si para el ejemplo anterior quisieramos omitir algun valor del arreglo que no ne
 
 `const [nombre1, , nombre3] = nombres; `
 
-`console.log(nombre1);` **//Resultado "Aroa"**
+`console.log(nombre1);` **// Resultado "Aroa"**
 
-`console.log(nombre3);` **//Resultado "Cindy"**
+`console.log(nombre3);` **// Resultado "Cindy"**
 
 Si queremos asignar algunos valores del arreglo a una variable y el resto a otra se puede hacer usando (...), de la siguiente forma:
 
@@ -286,9 +286,9 @@ Si queremos asignar algunos valores del arreglo a una variable y el resto a otra
 
 `const [nombre1, ...nombre2] = nombres; `
 
-`console.log(nombre1);` **//Resultado "Aroa"**
+`console.log(nombre1);` **// Resultado "Aroa"**
 
-`console.log(nombre2);` **//Resultado ["Saioa","Cindy"]**
+`console.log(nombre2);` **// Resultado ["Saioa","Cindy"]**
 
 Una cosa más que podemos hacer usando la asignación de desestructuración es intercambiar valores de las variables, de la siguiente forma:
 
@@ -298,9 +298,9 @@ Una cosa más que podemos hacer usando la asignación de desestructuración es i
 
 `[aroa, saioa] = [saioa, aroa]; `
 
-`console.log(aroa);` **//Resultado "Saioa"**
+`console.log(aroa);` **// Resultado "Saioa"**
 
-`console.log(saioa);` **//Resultado "Aroa"**
+`console.log(saioa);` **// Resultado "Aroa"**
 
 ### Desestructuracion en objetos
 
@@ -314,11 +314,11 @@ Digamos que queremos extraer datos de un objeto, y asignarlos a nuevas variables
 
 `let edad = persona.edad;`
 
-`console.log(nombre);` //Resultado "Aroa"
+`console.log(nombre);` **// Resultado "Aroa"**
 
-`console.log(apellido);` //Resultado "Caicedo Parra"
+`console.log(apellido);` **// Resultado "Caicedo Parra"**
 
-`console.log(edad);`  //Resultado 1"
+`console.log(edad);`  **// Resultado 1**
 
 Para el ejemplo anterior lo haremos con reestructuracion, en lugar de asignar los valores uno por uno podemos usar el objeto de la izquierda para extraer los datos, lo que en ejemplo anterior se hizo con tres lineas de codigo, en el siguiente se hará solo con una:
 
@@ -326,11 +326,11 @@ Para el ejemplo anterior lo haremos con reestructuracion, en lugar de asignar lo
 
 `let {nombre, apellido, edad} = persona;`
 
-`console.log(nombre);` //Resultado "Aroa"
+`console.log(nombre);` **// Resultado "Aroa"**
 
-`console.log(apellido);` //Resultado "Caicedo Parra"
+`console.log(apellido);` **// Resultado "Caicedo Parra"**
 
-`console.log(edad);`  //Resultado 1"
+`console.log(edad);`  **// Resultado 1**
 
 Si queremos asignar valores de un objeto a una nueva variable en lugar de usar el nombre de su propiedad, podemos hacer esto:
 
@@ -338,10 +338,90 @@ Si queremos asignar valores de un objeto a una nueva variable en lugar de usar e
 
 `let {nombre, apellido: apellidos, edad} = persona;`
 
-`console.log(nombre);` //Resultado "Aroa"
+`console.log(nombre);` **// Resultado "Aroa"**
 
-`console.log(apellidos);` //Resultado "Caicedo Parra"
+`console.log(apellidos);` **// Resultado "Caicedo Parra"**
 
-`console.log(edad);`  //Resultado 1"
+`console.log(edad);`  **// Resultado 1**
 
 Entonces los valores extraídos son pasados a la nueva variable en este caso _apellidos_.
+
+## Qué hace el operador de extensión en JS
+
+![image](https://github.com/blanichet01/Checkpoint-8/assets/151158422/cdd08bc0-8ab1-4b81-828a-b4157744528b)
+
+
+El operador de extensión (spread) en JavaScript es una poderosa caracteristica que se incorporo en ECMAScript 6 (ES6) y permite propagar los elementos iterables como arrays, cadenas u objetos, en otro elemento iterable o llamada a función.
+
+Se expresa con tres puntos (...) seguidos  de una expresión. El operador de extensión es una potente herramienta que proporciona una forma concisa y flexible de trabajar con datos en JavaScript, simplifica las operaciones complejas y permite un código más expresivo y eficiente.
+
+Puede ser usado para concatenar arrays, crear copias de arrays, convertir cadenas en arrays de caracteres, unir o clonar objetos y pasar dinámicamente valores a funciones o constructores, entre otros casos de uso.
+
+Ejemplos:
+
+* Para concatenar arrays: para distribuir los elementos de un array en otro array, es útil para concatenar arrays o crear una copia superficial de una array.
+
+`const array1 = [1,2,3,4];`
+
+`const array2 = [5,6,7,8];`
+
+`const concatenaArr = [...array1, ...array2];`
+
+`console.log(concatenaArr);` **// Resultado [1, 2, 3, 4, 5, 6]**
+
+* Extender cadenas de texto: para desglosar los caracteres de una cadena en un array, es útil para convertir una cadena en un array de caracteres, que puede manipularse o combinarse con otros arrays utilizando métodos de array.
+
+`const txt = "Hola";`
+
+`const texto = [...txt];`
+
+`console.log(texto); `**// Resultado ['H', 'o', 'l', 'a']**
+
+* Fusionar y clonar objetos: para propagar las propiedades de un objeto en otro objeto. Esto es útil para fusionar o clonar objetos, crear un nuevo objeto con algunas propiedades anuladas o extraer propiedades específicas de un objeto.
+
+`const obj1 = { a: 1, b: 2 };`
+
+`const obj2 = { b: 3, c: 4 };`
+
+`const fusionarObj = { ...obj1, ...obj2 };`
+
+`console.log(fusionarObj);` **// Resultado: { a: 1, b: 3, c: 4 } Fusionar**
+
+`const clonarObj = { ...obj1 };`
+
+`console.log(clonarObj);` **// Resultado: { a: 1, b: 2 } clonar**
+
+Al clonar o crear una copia con spread, los cambios que se efectuen en la copia afectaran al original, esto se debe a que el operador spread no crea copias completamente nuevas de los elementos o propiedades, sino que comparte referencias a los elementos o propiedades originales. Esto puede tener implicaciones de rendimiento cuando se trabaja con arrays u objetos grandes.
+
+* Extender argumentos de una función: para pasar valores de manera dinámica a una función o constructor.
+
+`const numeros = [2, 2, 4];`
+
+`const suma = (x, y, z) => x + y + z;`
+
+`console.log(suma(...numeros));` **// Resultado 8**
+
+* Combinacion de spread con desestructuración: para habilitar potentes técnicas de programación funcional. Te permite extraer y manipular elementos de arrays o propiedades de objetos con una sintaxis concisa y expresiva.
+
+`const numeros = [1, 2, 3, 4, 5];`
+
+`const [numero1, numero2, ...restante] = numbers;`
+
+`console.log(numero1);` **// Resultado 1**
+
+`console.log(numero2);` **// Resultado 2**
+
+`console.log(restante);` **// Resultado [3, 4, 5]**
+
+## Qué es la programación orientada a objetos
+
+
+
+
+
+
+
+
+
+
+
