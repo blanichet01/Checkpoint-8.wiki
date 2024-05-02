@@ -163,7 +163,7 @@ Esto es debido a que Javascript funciona con un modelo de “Hoisting de Variabl
 
 En JavaScript existen tres tipos de varibles let, var y const,.
 
-### let
+### Let
 
 Variable local, que pertenece solo a una funcion o clase y se puede redefinir
 Ejemplo:  
@@ -174,7 +174,7 @@ Ejemplo:
 |console.log(city);|console.log(city);|
 |_**Resultado: "Cali"**_|_**Resultado: "Otra ciudad"**_|
 
-### var
+### Var
 
 Variable global se puede usar en cualquier parte del codigo y se puede redefinir
 Ejemplo:
@@ -185,7 +185,7 @@ Ejemplo:
 |console.log(city);|console.log(city);|
 |_**Resultado: "Scottsdale"**_|_**Resultado: "Buga"**_|
 
-### const
+### Const
 
 Variable que mas se usa, porque no permite que se redefina la variable, y da un mensaje de error de que ya se encuentra asignada
 Ejemplo:
@@ -197,8 +197,151 @@ Ejemplo:
 
 ## Qué es una función de flecha
 
+Una función flecha tiene una sintaxis muy simple y concisa para crear funciones, y segun lo que se necesite puede ser mejor que las expresiones de funciones.
+Son muy convenientes para acciones simples de una línea, aunque a veces necesitamos una función más compleja, con múltiples expresiones o sentencias. En ese caso debemos encerrarlos entre llaves. La diferencia principal es que las llaves necesitan usar un return para devolver un valor (tal como lo hacen las funciones comunes).
+En las funciones flecha no se puede utilizar this lo cual es una limitación: las funciones flecha no pueden usarse como constructores y no se pueden llamar con new. Esto se debe a que están diseñadas para partes cortas de código que no tienen su propio “contexto”, sino que funcionan en el actual.
+
+Se llama funciones flecha, porque su sintaxis y se ve así:
+
+_nombreFuncion = () => {expresion} _
+
+En lugar de usar la palabra funcion se usa =>, esto crea una función sin argumentos, luego evalúa la expresion del lado derecho y devuelve su resultado.
+
+A continuacion se puede ver una imagen, donde se muestra la diferencia en la sintaxis de una funcion, expresion de funcion y funcion flecha las cuales son las tres formas de declarar funciones en JavaScript.
+
+![image](https://github.com/blanichet01/Checkpoint-8/assets/151158422/6eaf204a-5b28-4888-9202-a580a1ba20ea)
 
 
+* Ejemplo de función flecha sin argumento, donde helloWorld es el nombre de la función, cuando la función no tiene argumentos de pasa () vacio así:
 
+`helloWorld = () => {console.log("Hi there");} `
 
+`helloWorld();` **//Resultado "Hi there"**
 
+* Ejemplo de función flecha con 1 argumento, donde firstName es el nombre de la función y fName es su unico argumento, cuando pasamos un solo argumento no es necesario poner parentesis() así:
+
+`firstName = fName => { console.log(fName.toUpperCase());} `
+
+`firstName('Aroa');`**//Resultado "AROA"**
+
+* Ejemplo de función flecha con mas de 1 argumento, donde fullName es el nombre de la función y fName y lName los argumentos, cuando pasamos mas de un argumentos debe ir () y separados por como(,) así:
+
+`fullName = (fName, lName) => { `
+
+  `console.log(`${fName}  ${lName}`);`
+
+`}`
+
+`fullName('Saioa', 'Caicedo');` **//Resultado "Saioa Caicedo"**
+
+## Qué es la deconstrucción de variables
+
+![image](https://github.com/blanichet01/Checkpoint-8/assets/151158422/bb1eb5a8-7264-4722-8c70-44d340477fe1)
+
+La desestructuración es una expresión de JavaScript que hace posible extraer valores de los arreglos, o propiedades de objetos, en otras variables. Es decir, podemos obtener datos de arreglos y objetos, y asignarlos a variables.
+
+La asignación de desestructuración es una poderosa característica que vino con ES6 (ECMAScript6), antes de esto se debia hacer de la siguiente forma, como se puede ver se debia repetir el mismo proceso varias veces para lograr asignar cada valor del arreglo o objeto a una variable, y la asignación de desestructuración hace que esto sea más fácil.
+
+### Desestructuración en arreglos
+
+`const nombres = ['Aroa', 'Saioa', 'Cindy']`
+
+`const nombre1 = nombres[0]; `
+
+`const nombre2 = nombres[1]; `
+
+`const nombre3 = nombres[3]; `
+
+`console.log(nombre1);` **//Resultado "Aroa"**
+
+`console.log(nombre2);` **//Resultado "Saioa"**
+
+`console.log(nombre3);` **//Resultado "Cindy"**
+
+Si queremos extraer datos de arreglos, es bastante simple usando la asignación de desestructuración, En el siguiente ejemplo se pone cada nombre de la lista en una variable respectivamente así:
+
+`const nombres = ['Aroa', 'Saioa', 'Cindy']`
+
+`const [nombre1, nombre2, nombre3] = nombres; `
+
+`console.log(nombre1);` **//Resultado "Aroa"**
+
+`console.log(nombre2);` **//Resultado "Saioa"**
+
+`console.log(nombre3);` **//Resultado "Cindy"**
+
+Si para el ejemplo anterior quisieramos omitir algun valor del arreglo que no necesitemos se podria hacer usando (,) de la siguiente forma:
+
+`const nombres = ['Aroa', 'Saioa', 'Cindy']`
+
+`const [nombre1, , nombre3] = nombres; `
+
+`console.log(nombre1);` **//Resultado "Aroa"**
+
+`console.log(nombre3);` **//Resultado "Cindy"**
+
+Si queremos asignar algunos valores del arreglo a una variable y el resto a otra se puede hacer usando (...), de la siguiente forma:
+
+`const nombres = ['Aroa', 'Saioa', 'Cindy']`
+
+`const [nombre1, ...nombre2] = nombres; `
+
+`console.log(nombre1);` **//Resultado "Aroa"**
+
+`console.log(nombre2);` **//Resultado ["Saioa","Cindy"]**
+
+Una cosa más que podemos hacer usando la asignación de desestructuración es intercambiar valores de las variables, de la siguiente forma:
+
+`let aroa = 'Aroa'`
+
+`let saioa = 'Saioa'`
+
+`[aroa, saioa] = [saioa, aroa]; `
+
+`console.log(aroa);` **//Resultado "Saioa"**
+
+`console.log(saioa);` **//Resultado "Aroa"**
+
+### Desestructuracion en objetos
+
+Digamos que queremos extraer datos de un objeto, y asignarlos a nuevas variables. Antes de ES6, debia hacerse de la siguiente forma:
+
+`let persona = {nombre: "Aroa", apellido: "Caicedo Parra", edad: 1};`
+
+`let nombre = persona.nombre;`
+
+`let apellido = persona.apellido;`
+
+`let edad = persona.edad;`
+
+`console.log(nombre);` //Resultado "Aroa"
+
+`console.log(apellido);` //Resultado "Caicedo Parra"
+
+`console.log(edad);`  //Resultado 1"
+
+Para el ejemplo anterior lo haremos con reestructuracion, en lugar de asignar los valores uno por uno podemos usar el objeto de la izquierda para extraer los datos, lo que en ejemplo anterior se hizo con tres lineas de codigo, en el siguiente se hará solo con una:
+
+`let persona = {nombre: "Aroa", apellido: "Caicedo Parra", edad: 1};`
+
+`let {nombre, apellido, edad} = persona;`
+
+`console.log(nombre);` //Resultado "Aroa"
+
+`console.log(apellido);` //Resultado "Caicedo Parra"
+
+`console.log(edad);`  //Resultado 1"
+
+Si queremos asignar valores de un objeto a una nueva variable en lugar de usar el nombre de su propiedad, podemos hacer esto:
+
+`let persona = {nombre: "Aroa", apellido: "Caicedo Parra", edad: 1};`
+
+`let {nombre, apellido: apellidos, edad} = persona;`
+
+`console.log(nombre);` //Resultado "Aroa"
+
+`console.log(apellidos);` //Resultado "Caicedo Parra"
+
+`console.log(edad);`  //Resultado 1"
+
+Entonces los valores extraídos son pasados a la nueva variable en este caso _apellidos_.
