@@ -415,6 +415,179 @@ Al clonar o crear una copia con spread, los cambios que se efectuen en la copia 
 
 ## Qué es la programación orientada a objetos
 
+OOP (Programación orientada a objetos) es un paradigma de programación en el que los datos son encapsulados en objetos, es decir que los programas se pueden organizar como una colección de objetos conectados entre si, cada uno con su propio conjunto de datos y funcionalidades.
+
+La OOP ha ganada gran popularidad en el mundo de la programación ya que aporta grandes ventajas para construir aplicaciones sólidas y flexibles, dado que permite estructurar un programa de software en piezas simples y reutilizables de planos de código (clases) para crear instancias individuales de objetos,
+esto nos ayuda muchísimo en sistemas grandes, ya que en vez de pensar en funciones, pensamos en las relaciones o interacciones de los diferentes componentes del sistema. Un software se realiza organizando piezas de información y comportamientos relacionados en una plantilla llamada clase. Luego, se crean objetos individuales a partir de la clase y todo el software se ejecuta haciendo que varios objetos interactúen entre sí para crear un programa más grande.
+
+La Programación Orientada a objetos permite que el código sea reutilizable, organizado y fácil de mantener. Sigue el principio de desarrollo de software utilizado por muchos programadores DRY (Don’t Repeat Yourself), para evitar duplicar el código y crear de esta manera programas mucho mas eficientes.
+La clave de la POO radica en la interacción entre estos objetos, los cuales pueden comunicarse entre sí enviándose mensajes y colaborando para lograr un objetivo común.
+
+### Clases, objetos e instancias
+
+Resumiendo los programas orientados a objetos, consistiría en hacer clases y crear objetos a partir de estas clases. Las clases forman el modelo a partir del que se estructuran los datos y los comportamientos.
+
+Una clase es una plantilla. Define de manera genérica cómo van a ser los objetos de un determinado tipo. Por ejemplo, una clase para representar a animales puede llamarse ‘animal’ y tener una serie de atributos, como ‘nombre’ o ‘edad’ (que normalmente son propiedades), y una serie con los comportamientos que estos pueden tener, como saltar o correr, y que a su vez se implementan como métodos de la clase (funciones).
+
+Un ejemplo sencillo de un objeto, podría ser un animal. Un animal tiene una edad, por lo que creamos un nuevo atributo de ‘edad’ y, además, puede envejecer, por lo que definimos un nuevo método. Datos y lógica. Esto es lo que se define en muchos programas como la definición de una clase, que es la definición global y genérica de muchos objetos.
+
+Con la clase se pueden crear instancias de un objeto, cada uno de ellos con sus atributos definidos de forma independiente, como en la siguiente imagen donde perro y gato son instancias u objetos de la clase animal y cada uno de ellos tiene atributos, los dos comparten la lógica de la clase animal, pero cada uno tiene su estado de forma independiente.
+
+![image](https://github.com/blanichet01/Checkpoint-8/assets/151158422/4d0ec1bd-d02a-4657-aa4c-ecbe14b0b690)
+
+Implementar la Programación Orientada a Objetos (POO) en diferentes lenguajes de programación implica utilizar las características y sintaxis específicas de cada uno.
+
+Ejemplo de tecnicas de programacion orientada a objetos en JavaScript:
+
+`class Instructor { ` **// clase**
+
+  `constructor({ name, role = 'assistant' }) {`
+
+    `this.name = name; `
+
+    `this.role = role; }`**//funcion constructor**
+  
+  `renderDetails(){   `**//metodo dentro de la clase instructor**
+
+    `console.log(`${this.name}: ${this.role}`)}}`
+
+`const jon = new Instructor({ name: 'Jon Snow'}); `**//instancia de la clase instructor**
+
+`const aroa = new Instructor({ name: 'Aroa Caicedo Parra', role: 'teacher'}); `**//instancia de la clase instructor**
+
+`jon.renderDetails();`
+
+`aroa.renderDetails();`
+
+### Principios de la Programación Orientada a Objetos 
+
+|Principio|Definición|
+|---------|----------|
+|Encapsulamiento|Contiene toda la información importante de un objeto dentro del mismo y solo expone la información seleccionada al mundo exterior. Por lo tanto, los atributos internos de un objeto deberían ser inaccesibles desde fuera, pudiéndose modificar sólo llamando a las funciones correspondientes. Con esto conseguimos mantener el estado a salvo de usos indebidos o que puedan resultar inesperados.| 
+|Abstracción|Es cuando el usuario interactúa solo con los atributos y métodos seleccionados de un objeto, utilizando herramientas simplificadas de alto nivel para acceder a un objeto complejo.El concepto de abstracción facilita el mantenimiento de un código de gran tamaño, donde a lo largo del tiempo pueden surgir diferentes cambios. Así, la abstracción se basa en usar cosas simples para representar la complejidad. Los objetos y las clases representan código subyacente, ocultando los detalles complejos al usuario.|
+|Herencia|Define relaciones jerárquicas entre clases, de forma que atributos y métodos comunes puedan ser reutilizados. Las clases principales extienden atributos y comportamientos a las clases secundarias. A través de la definición en una clase de los atributos y comportamientos básicos, se pueden crear clases secundarias, ampliando así la funcionalidad de la clase principal y agregando atributos y comportamientos adicionales.|
+|Polimorfismo|Consiste en diseñar objetos para compartir comportamientos, lo que nos permite procesar objetos de diferentes maneras. Es la capacidad de presentar la misma interfaz para diferentes formas subyacentes o tipos de datos. Al utilizar la herencia, los objetos pueden anular los comportamientos principales compartidos, con comportamientos secundarios específicos. El polimorfismo permite que el mismo método ejecute diferentes comportamientos de dos formas: anulación de método y sobrecarga de método.|
+
+### Beneficios de Programación Orientada a Objetos
+
+* Reutilización del código.
+* Convierte cosas complejas en estructuras simples reproducibles.
+* Evita la duplicación de código.
+* Permite trabajar en equipo gracias al encapsulamiento ya que minimiza la posibilidad de duplicar funciones cuando varias personas trabajan sobre un mismo objeto al mismo tiempo.
+* Al estar la clase bien estructurada permite la corrección de errores en varios lugares del código.
+* Protege la información a través de la encapsulación, ya que solo se puede acceder a los datos del objeto a través de propiedades y métodos privados.
+* La abstracción nos permite construir sistemas más complejos y de una forma más sencilla y organizada.
+
+## Qué es una promesa en JS
+
+Una promesa es un objeto que representa un valor que puede estar disponible ahora, en el futuro o nunca. Esta representación encapsula el resultado (éxito o error) de una operación asíncrona. Las promesas en JavaScript son una característica de manejo asíncrono que se introdujo para facilitar la gestión de operaciones asíncronas en el lenguaje.
+
+Las promesas en JavaScript sirven para manejar operaciones asíncronas de manera más estructurada y legible. Cuando realizas tareas que no se completan de inmediato, como llamadas a API, lecturas de archivos o consultas a bases de datos, JavaScript necesita una forma de gestionar estas operaciones sin bloquear la ejecución del código.
+
+![image](https://github.com/blanichet01/Checkpoint-8/assets/151158422/850fe975-773b-45d6-aad2-b6ebec893020)
+
+
+Las promesas nos ayudan a cumplir varias funciones:
+
+**1. Manejo del flujo asíncrono óptimo**
+
+Te permiten escribir un código más limpio y comprensible al evitar el anidamiento excesivo de callbacks. En lugar de anidar múltiples callbacks, puedes encadenar métodos .then() de manera más legible.
+
+**2. Gestión de errores**
+
+Brindan un mecanismo más efectivo para manejar errores en operaciones asíncronas. Puedes usar el método .catch() para capturar errores que ocurren en cualquier parte de la cadena de promesas.
+
+**3. Encadenamiento de operaciones**
+
+Permiten encadenar múltiples operaciones asíncronas de una manera más intuitiva. El resultado de una promesa puede ser pasado como entrada a la siguiente promesa en la cadena utilizando el método .then().
+
+**4. Manejo de varias promesas**
+
+Puedes utilizar constructores como Promise.all() y Promise.race() para manejar múltiples promesas al mismo tiempo. El primero espera a que todas las promesas se cumplan antes de continuar, mientras que el segundo se resuelve tan pronto como una de las promesas se cumple.
+
+**5. Legible y mantenible**
+
+Las promesas hacen que el código asíncrono sea más fácil de leer y mantener, ya que proporcionan una estructura clara para manejar resultados exitosos y errores.
+
+**6. Compatibilidad con async/await**
+
+Asimismo, forman la base de las funciones async y await, una característica introducida en versiones más recientes de JavaScript. async/await simplifica aún más el manejo de código asíncrono al hacer que parezca código síncrono, mejorando la legibilidad.
+
+Ejemplo de promesa:
+
+`let sleepyGreeting = new Promise((resolve, reject) => {`**//Aquí se realiza la operación asíncrona, si la operación es exitosa, se llama a resolve(valor), si ocurre un error, se llama a reject(error)**
+
+  `setTimeout(() => {`
+
+   ` resolve('Hello....')` **// Manejar el resultado si la promesa se cumple**
+
+  `}, 2000);` 
+
+ ` setTimeout(() => {`
+
+    `reject(Error('Too sleepy...'))` **// Manejar el error si la promesa es rechazada**
+
+ ` }, 2000);});`
+
+`sleepyGreeting`
+
+  `.then(data => {`
+
+    `console.log(data);`})`
+
+  `.catch(err => {`
+
+    `console.error(err);});`
+
+## Qué hacen async y await por nosotros
+
+Async y await en JavaScript son dos palabras clave que nos permiten transformar un código asíncrono para que parezca ser síncrono. Estas palabras clave son muy utilizadas en el contexto de código realizado con promesas(vistas anteriormente).
+
+La declaración de función async define una función asíncrona, la cual devuelve un objeto, Cuando se llama a una función async, esta devuelve un elemento Promise. Cuando la función async devuelve un valor, Promise se resolverá con el valor devuelto. Si la función async genera una excepción o algún valor, Promise se rechazará con el valor generado.
+
+Una función async puede contener una expresión await, la cual pausa la ejecución de la función asíncrona y espera la resolución de la Promise pasada y, a continuación, reanuda la ejecución de la función async y devuelve el valor resuelto.
+
+Su sintaxis es la siguiente:
+
+_async function name([param[, param[, ... param]]]) {_
+   _statements_
+_}_
+
+Donde name es el nombre de la función, param el nombre de un argumento que se debe pasar a la función y statements las declaraciones que conforman el cuerpo de la función.
+
+Ejemplo:
+
+`const login = () => {`
+
+  `return new Promise((resolve, reject) => {` **//Promesa**
+
+    `setTimeout(() => {`
+
+      `resolve('User logged in...');`
+
+    `}, 2000);  });}`
+
+`const updateAccount = () => {`
+
+  `return new Promise((resolve, reject) => {`
+
+    `setTimeout(() => {`
+
+      `resolve('Updating last login...');`
+
+    `}, 2000);  });}`
+
+`async function loginActivities() {` **//funcion async**
+
+  `const returnedLogin = await login();`
+
+  `console.log(returnedLogin);`
+
+  `const returnedUpdateAccount = await updateAccount();`  **//instruccion await**
+
+  `console.log(returnedUpdateAccount);}`
+
+`loginActivities();`
 
 
 
