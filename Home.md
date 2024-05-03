@@ -525,7 +525,7 @@ Ejemplo de promesa:
 
  ` setTimeout(() => {`
 
-    `reject(Error('Too sleepy...'))`  **//Manejar el error si la promesa no se cumple**
+   `reject(Error('Too sleepy...'))`  **//Manejar el error si la promesa no se cumple**
 
  ` }, 2000);});`
 
