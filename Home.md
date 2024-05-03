@@ -533,7 +533,7 @@ Ejemplo de promesa:
 
   `.then(data => {`
 
-    `console.log(data);`})`
+    `console.log(data);})`
 
   `.catch(err => {`
 
