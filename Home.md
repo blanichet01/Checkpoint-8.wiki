@@ -519,7 +519,7 @@ Ejemplo de promesa:
 
   `setTimeout(() => {`
 
-   ` resolve('Hello....')` **// Manejar el resultado si la promesa se cumple**
+   ` resolve('Hello....')`   **//Manejar el resultado si la promesa se cumple**
 
   `}, 2000);` 
 
